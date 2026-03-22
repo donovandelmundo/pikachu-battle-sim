@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pokemon Battle</title>
+        <link rel="stylesheet" href="pokemon.css">
+    </head>
+
+    <body>
+        <div id="game-box">
+            <h2 style="text-align:center; color: #e94560;">⚔️ Pokemon Battle</h2>
+            
+            <div class="stat-bar">
+                🐉 Wild: <span id="wild-name">-</span> | Lv <span id="wild-level">-</span> | HP: <span id="wild-hp">-</span>
+                <div class="health-bar-container">
+                    <div class="health-bar" id="wild-hp-bar"></div>
+                </div>
+            </div>
+            <div class="stat-bar" id="your-pokemon">
+                🧢 Your Pokemon: Pikachu | HP: <span id="player-hp">-</span>
+                <div class="health-bar-container">
+                    <div class="health-bar" id="player-hp-bar"></div>
+                </div>
+            </div>
+        
+            <div id="log"></div>
+
+            <div id="moves">
+                <button onclick="useMove(0)">Slam</button>
+                <button onclick="useMove(1)">Headbutt</button>
+                <button onclick="useMove(2)">Tackle</button>
+                <button onclick="useMove(3)">Rest</button>
+            </div>
+            <button id="restart" onclick="startFight()">Restart Game</button>
+        </div>
+
+        <script src="pokemon.js"></script>
+
+    </body>
+</html>
